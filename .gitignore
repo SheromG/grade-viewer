@@ -1,0 +1,10 @@
+node_modules
+dist
+# Student records and keys are private; never commit them.
+/Grades
+/data
+/secrets
+.env
+.env.*
+!.env.example
+.vercel
